@@ -1,0 +1,167 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #0B0A10;
+    --bg-surface: #14121C;
+    --text-primary: #FFFFFF;
+    --text-secondary: #A6A2B5;
+    --text-muted: #6E6A7D;
+    --border-hairline: rgba(255, 255, 255, 0.12);
+    --accent-violet: rgba(145, 134, 206, 1);
+  }
+
+  html {
+    background-color: #0B0A10;
+    color: #FFFFFF;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0B0A10;
+    color: #FFFFFF;
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid rgba(145, 134, 206, 1);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: 'Unbounded', sans-serif;
+}
+
+.font-outline {
+  font-family: 'Syncopate', sans-serif;
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.92);
+  paint-order: stroke fill;
+}
+
+.font-outline-subtle {
+  font-family: 'Syncopate', sans-serif;
+  font-weight: 700;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.35);
+  paint-order: stroke fill;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.hero-portrait-treatment {
+  filter: drop-shadow(0 0 24px rgba(150, 130, 220, 0.35)) brightness(1.05) contrast(1.1);
+}
+
+/* Subtle 4% SVG Film Grain Overlay (GPU transform only) */
+@keyframes filmGrainShift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  25% {
+    transform: translate3d(-2%, 1%, 0);
+  }
+  50% {
+    transform: translate3d(1%, -2%, 0);
+  }
+  75% {
+    transform: translate3d(-1%, -1%, 0);
+  }
+}
+
+.film-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  opacity: 0.04;
+  animation: filmGrainShift 8s steps(4) infinite;
+}
+
+/* Slow Drifting Background Violet Glow Orbs (20s+ loops, transform only) */
+@keyframes orbDriftOne {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6vw, 8vh, 0) scale(1.08);
+  }
+}
+
+@keyframes orbDriftTwo {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-7vw, -6vh, 0) scale(1.1);
+  }
+}
+
+.bg-orb-one {
+  animation: orbDriftOne 24s ease-in-out infinite;
+}
+
+.bg-orb-two {
+  animation: orbDriftTwo 28s ease-in-out infinite;
+}
+
+/* Slow Breathing Violet Spotlight (8s loop, opacity only) */
+@keyframes spotlightBreath {
+  0%, 100% {
+    opacity: 0.72;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.spotlight-breath {
+  animation: spotlightBreath 8s ease-in-out infinite;
+}
+
+/* Subtle Footer Logo Shine Loop (transform only) */
+@keyframes logoShine {
+  0% {
+    transform: translate3d(-130%, 0, 0) skewX(-20deg);
+  }
+  35%, 100% {
+    transform: translate3d(220%, 0, 0) skewX(-20deg);
+  }
+}
+
+.logo-shine-sweep {
+  animation: logoShine 5.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+/* Current Badge Violet Aura Pulse (opacity only) */
+@keyframes currentGlow {
+  0%, 100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+.current-badge-glow {
+  animation: currentGlow 2.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .film-grain-overlay,
+  .bg-orb-one,
+  .bg-orb-two,
+  .spotlight-breath,
+  .logo-shine-sweep,
+  .current-badge-glow {
+    animation: none !important;
+    transform: none !important;
+  }
+}

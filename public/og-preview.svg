@@ -1,0 +1,56 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 220) rotate(135) scale(520 420)">
+      <stop stop-color="#9186CE" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#0B0A10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 540) rotate(35) scale(460 320)">
+      <stop stop-color="#9186CE" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#0B0A10" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="96" y1="0" x2="480" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9186CE" />
+      <stop offset="1" stop-color="#9186CE" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="#0B0A10" />
+  <rect width="1200" height="630" fill="url(#glow1)" />
+  <rect width="1200" height="630" fill="url(#glow2)" />
+
+  <!-- Subtle Hairline Frame -->
+  <rect x="40" y="40" width="1120" height="550" rx="20" fill="#14121C" fill-opacity="0.48" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" />
+
+  <!-- Top Brand Mark -->
+  <text x="96" y="126" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="-1">
+    BJ<tspan fill="#9186CE">.</tspan>
+  </text>
+
+  <!-- Kicker -->
+  <text x="96" y="236" fill="#9186CE" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5">
+    PORTFOLIO
+  </text>
+
+  <!-- Name -->
+  <text x="96" y="324" fill="#FFFFFF" font-family="DejaVu Sans, Arial, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">
+    Bhavesh Jaware
+  </text>
+
+  <!-- Role Title -->
+  <text x="96" y="388" fill="#E4E2EE" font-family="DejaVu Sans, Arial, sans-serif" font-size="32" font-weight="600">
+    AI/ML &amp; Data Science Student
+  </text>
+
+  <!-- Hairline Accent Divider -->
+  <rect x="96" y="424" width="384" height="2" fill="url(#accentLine)" />
+
+  <!-- Disciplines -->
+  <text x="96" y="476" fill="#A6A2B5" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="3.2">
+    PYTHON  ·  MACHINE LEARNING  ·  DATA SCIENCE  ·  GENAI
+  </text>
+
+  <!-- Bottom Meta -->
+  <text x="96" y="542" fill="#6E6A7D" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="1">
+    Pimpri Chinchwad University  ·  Roha, Maharashtra, India
+  </text>
+</svg>
